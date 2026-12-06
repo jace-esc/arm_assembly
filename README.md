@@ -1,4 +1,4 @@
-** 32-Bit Arm Assembly **
+**32-Bit Arm Assembly**
 
 A follow along to LaurieWired's 32-bit Arm Assembly Tutorials
 
